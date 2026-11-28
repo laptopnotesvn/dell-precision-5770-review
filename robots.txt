@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laptopnotesvn.github.io/dell-precision-5770-review/sitemap.xml
